@@ -6,20 +6,20 @@ local options = {
 }
 
 if platform.is_win then
-  options.default_prog = { "powershell" }
+  options.default_prog = { "pwsh" }
   options.launch_menu = {
-    { label = " PowerShell v1", args = { "powershell" } },
     { label = " PowerShell v7", args = { "pwsh" } },
+    -- { label = " PowerShell v1", args = { "powershell" } },
     { label = " Cmd", args = { "cmd" } },
-    { label = " Nushell", args = { "nu" } },
+    -- { label = " Nushell", args = { "nu" } },
     {
       label = " GitBash",
-      args = { "C:\\soft\\Git\\bin\\bash.exe" },
+      args = { "C:\\Program Files\\Git\\bin\\bash.exe" },
     },
-    {
-      label = " AlmaLinux",
-      args = { "ssh", "kali@192.168.44.147", "-p", "22" },
-    },
+    -- {
+    --   label = " AlmaLinux",
+    --   args = { "ssh", "kali@192.168.44.147", "-p", "22" },
+    -- },
   }
 elseif platform.is_mac then
   options.default_prog = { "/opt/homebrew/bin/fish", "--login" }
